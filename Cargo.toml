@@ -31,4 +31,4 @@ tracing = "0.1.29"
 tracing-indicatif = "0.3.10"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "registry"] }
 url = "2"
-walkdir = "2.3"
+walkdir = "3"
